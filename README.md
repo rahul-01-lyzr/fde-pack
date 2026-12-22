@@ -4,6 +4,8 @@ A portable, harness-agnostic suite of **7 Agent Skills** and **18 ready-to-use t
 
 Built to the open [Agent Skills (`agentskills.io`)](https://agentskills.io) standard (`SKILL.md` + `references/`), so the exact same skills work natively across **Claude Code, Cursor, Antigravity, OpenAI Codex, Gemini CLI, OpenCode**, and any other coding harness that discovers `SKILL.md` directories.
 
+> **Want a single file you can paste or upload into *any* chatbot, LLM, or harness without installing skills?** Grab [**The Ultimate FDE Framework** (`THE_ULTIMATE_FDE_FRAMEWORK.md`)](./THE_ULTIMATE_FDE_FRAMEWORK.md) — a self-contained, concise ~170-line reference covering all 5 phases, 13 steps, checklists, gates, and copy-paste kickoff prompts.
+
 ---
 
 ## Table of Contents
@@ -209,6 +211,7 @@ Every skill reads from and writes to a standardized `fde-docs/` folder inside yo
 ```text
 fde-pack/
 ├── README.md
+├── THE_ULTIMATE_FDE_FRAMEWORK.md   # Standalone single-file framework for any LLM / chatbot / harness
 ├── LICENSE
 ├── .gitignore
 ├── scripts/
